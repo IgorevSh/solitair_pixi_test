@@ -1,0 +1,17 @@
+export const CARD_SUiT ={
+    HEART:'H',
+    DIAMOND:'D',
+    SPADE:'S',
+    CLUB:'C'
+}
+export const CARD_SUIT_COLOR = {
+    RED:'RED',
+    BLACK:'BLACK'
+}
+
+export const COLOR_SUIT ={
+    [CARD_SUiT.HEART]:CARD_SUIT_COLOR.RED,
+    [CARD_SUiT.DIAMOND]:CARD_SUIT_COLOR.RED,
+    [CARD_SUiT.SPADE]:CARD_SUIT_COLOR.BLACK,
+    [CARD_SUiT.CLUB]:CARD_SUIT_COLOR.BLACK,
+}
